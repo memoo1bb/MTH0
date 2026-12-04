@@ -1,2 +1,2 @@
-Open From Below Link:
+Open Here:
 https://memoo1bb.github.io/MTH0/
